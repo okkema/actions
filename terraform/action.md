@@ -1,6 +1,6 @@
 # Deploy Terraform
 
-Initializes, validates, plans, and applies Terraform configuration in a single step. Set `upgrade: true` to upgrade providers and modules on init.
+Initializes, validates, plans, and applies Terraform configuration in a single step. Set `upgrade: true` to upgrade providers and modules on init. Check out the repository before calling this action; starting in `v3` it no longer performs a checkout of its own, so downloaded build artifacts are preserved.
 
 ## Inputs
 
